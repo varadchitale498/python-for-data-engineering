@@ -1,0 +1,7 @@
+SERVER LOG ANALYSIS REPORT
+
+Total logs: 10
+INFO: 5
+WARNING: 2
+ERROR: 3
+Error percentage: 30.0%

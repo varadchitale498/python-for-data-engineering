@@ -1,0 +1,10 @@
+INFO Server started
+INFO Database connected
+ERROR Database connection failed
+WARNING High memory usage
+INFO User logged in
+ERROR API request failed
+WARNING Disk space low
+INFO Data pipeline completed
+ERROR File not found
+INFO Server stopped
